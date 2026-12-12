@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marché de Noël de Malakoff 2026 (92) : photos et vidéos des géants lumineux</title>
+<meta name="description" content="Photos et vidéos de Noël 2026 à Malakoff (92), aux portes de Paris : parade des géants lumineux, danseurs et marché de Noël devant l'Hôtel de Ville et le Théâtre 71.">
+<link rel="canonical" href="https://jaycedonovane.github.io/MalaKoFFNoel2026/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Noël 2026 à Malakoff : les géants lumineux">
+<meta property="og:description" content="Photos et vidéos de la parade de Noël à Malakoff (92), près de Paris.">
+<meta property="og:url" content="https://jaycedonovane.github.io/MalaKoFFNoel2026/">
+<meta property="og:image" content="https://jaycedonovane.github.io/MalaKoFFNoel2026/partage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoObject","name":"Parade des géants lumineux, Noël 2026 à Malakoff (92)","description":"Parade de Noël à Malakoff, près de Paris.","thumbnailUrl":"https://jaycedonovane.github.io/MalaKoFFNoel2026/videos/20261212_182343.jpg","contentUrl":"https://jaycedonovane.github.io/MalaKoFFNoel2026/videos/20261212_182343.mp4","uploadDate":"2026-12-12"}
+</script>
+<style>
+body{margin:0;background:#0b1220;color:#fff8ec;font-family:Georgia,serif;text-align:center}
+h1{font-size:clamp(1.8rem,7vw,3.4rem);margin:28px 12px 6px;color:#ffd166}
+h2{color:#5ef2d6;margin:36px 12px 10px}
+p{margin:0 auto 16px;max-width:700px;padding:0 14px;line-height:1.5}
+#vedette{width:min(94vw,460px);max-height:82vh;border:5px solid #ffd166;border-radius:14px;background:#000}
+button{font:inherit;font-size:1.1rem;background:#c1121f;color:#fff;border:0;border-radius:30px;padding:12px 26px;margin:14px;cursor:pointer}
+#videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,300px));justify-content:center;gap:14px;padding:0 14px}
+#videos video{width:100%;aspect-ratio:9/16;background:#000;border-radius:10px}
+#galerie{columns:4 220px;column-gap:14px;padding:14px;max-width:1200px;margin:auto}
+#galerie img{width:100%;box-sizing:border-box;margin-bottom:14px;border:5px solid #fff;cursor:pointer;break-inside:avoid}
+#grand{position:fixed;inset:0;background:#000e;display:none;align-items:center;justify-content:center;z-index:2}
+#grand img{max-width:94vw;max-height:92vh}
+.tags{color:#8fa3bf;font-size:.9rem;margin:30px auto}
+.flocon{position:fixed;top:-5vh;pointer-events:none;animation:neige linear infinite;opacity:.6}
+@keyframes neige{to{transform:translateY(110vh) rotate(360deg)}}
+</style>
+</head>
+<body>
+<h1>🎄 Noël 2026 à Malakoff 🎅</h1>
+<p>La parade des <strong>géants lumineux</strong> au marché de Noël de Malakoff (92), aux portes de Paris : photos et vidéos du 12 décembre 2026.</p>
+<h2>⭐ Le grand moment</h2>
+<video id="vedette" src="videos/20261212_182343.mp4" poster="videos/20261212_182343.jpg" controls playsinline preload="metadata"></video>
+<br><button id="partager">📤 Partager avec les amis</button>
+<h2>🎬 Les autres vidéos</h2>
+<div id="videos"></div>
+<h2>📸 Les photos</h2>
+<div id="galerie"></div>
+<p class="tags">#Malakoff #NoelAMalakoff #MarcheDeNoel #Noel2026 #Paris #GrandParis #HautsDeSeine #92 #SortirAParis #GeantsLumineux #Parade</p>
+<div id="grand"><img alt=""></div>
+<script src="photos.js"></script>
+<script src="videos.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+(window.VIDEOS || []).filter(n => n !== '20261212_182343').forEach(n => {
+  const v = document.createElement('video');
+  v.src = 'videos/' + n + '.mp4';
+  v.poster = 'videos/' + n + '.jpg';
+  v.controls = true; v.playsInline = true; v.preload = 'none';
+  $('videos').appendChild(v);
+});
+(window.PHOTOS || []).forEach(nom => {
+  const img = document.createElement('img');
+  img.src = 'photos/' + nom;
+  img.loading = 'lazy';
+  img.alt = 'Noël 2026 à Malakoff (92), parade des géants lumineux';
+  img.onclick = () => { $('grand').firstChild.src = img.src; $('grand').style.display = 'flex'; };
+  $('galerie').appendChild(img);
+});
+$('grand').onclick = () => $('grand').style.display = 'none';
+document.addEventListener('play', e => document.querySelectorAll('video').forEach(v => { if (v !== e.target) v.pause(); }), true);
+$('partager').onclick = () => {
+  const d = { title: 'Noël 2026 à Malakoff', text: 'Les géants lumineux à Malakoff ! #Malakoff #Noel2026', url: location.href };
+  if (navigator.share) navigator.share(d).catch(() => {});
+  else navigator.clipboard.writeText(d.url).then(() => $('partager').textContent = 'Lien copié ✔');
+};
+for (let i = 0; i < 20; i++) {
+  const f = document.createElement('span');
+  f.className = 'flocon'; f.textContent = '❄';
+  f.style.left = Math.random() * 100 + 'vw';
+  f.style.animationDuration = 8 + Math.random() * 10 + 's';
+  f.style.animationDelay = -Math.random() * 18 + 's';
+  document.body.appendChild(f);
+}
+</script>
+</body>
+</html>
